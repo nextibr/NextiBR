@@ -78,18 +78,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "NextiBR — Inovação e Tecnologia" },
+      { title: "NextiBR — Inovação e Tecnologia | Projeto AURA" },
       {
         name: "description",
         content:
-          "Startup de tecnologia do Piauí, selecionada no Programa Centelha PI com o projeto AURA.",
+          "A NextiBR é uma startup de tecnologia do Piauí, selecionada no Programa Centelha PI. O AURA é a plataforma de IA que analisa comentários do TikTok Shop em português para ajudar creators e afiliados de beleza a entender dúvidas, objeções e emoções do público.",
       },
       { name: "author", content: "NextiBR" },
-      { property: "og:title", content: "NextiBR — Inovação e Tecnologia" },
+      { property: "og:title", content: "NextiBR — Inovação e Tecnologia | Projeto AURA" },
       {
         property: "og:description",
         content:
-          "Startup de tecnologia do Piauí, selecionada no Programa Centelha PI com o projeto AURA.",
+          "A NextiBR é uma startup de tecnologia do Piauí, selecionada no Programa Centelha PI. O AURA é a plataforma de IA que analisa comentários do TikTok Shop em português para ajudar creators e afiliados de beleza a entender dúvidas, objeções e emoções do público.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -117,7 +117,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="pt-BR">
       <head>
         <HeadContent />
       </head>
@@ -140,4 +140,3 @@ function RootComponent() {
     </QueryClientProvider>
   );
 }
-

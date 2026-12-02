@@ -16,7 +16,9 @@ export function ContactFooter() {
         <div className="grid gap-12 lg:grid-cols-2">
           <ScrollReveal direction="right" className="w-full">
             <div>
-              <span className="text-xs font-bold uppercase tracking-[0.2em] text-brand-yellow">Contato</span>
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-brand-yellow">
+                Contato
+              </span>
               <h2 className="mt-3 text-3xl font-bold sm:text-4xl">Vamos conversar</h2>
               <p className="mt-3 max-w-md text-background/70">
                 Quer conhecer o AURA, propor uma parceria ou saber mais sobre a NextiBR? Envie sua
@@ -90,10 +92,14 @@ export function ContactFooter() {
                     maxLength={2000}
                     value={form.message}
                     onChange={(e) => handleFieldChange("message", e.target.value)}
-                    placeholder="Como podemos ajudar?"
+                    placeholder="Conte como podemos ajudar (ex.: parceria, teste do AURA, dúvida)"
                   />
                 </div>
-                <Button type="submit" disabled={sending} className="gradient-brand w-full rounded-full font-semibold">
+                <Button
+                  type="submit"
+                  disabled={sending}
+                  className="gradient-brand w-full rounded-full font-semibold"
+                >
                   {sending ? "Enviando..." : "Enviar mensagem"}
                 </Button>
               </div>
@@ -104,7 +110,8 @@ export function ContactFooter() {
         <div className="mt-16 flex flex-col items-center gap-4 border-t border-background/15 pt-8 sm:flex-row sm:justify-between">
           <img src={logo} alt="Logo NextiBR" className="h-9 w-auto brightness-0 invert" />
           <p className="text-xs text-background/60">
-            © {new Date().getFullYear()} NextiBR — Inovação e Tecnologia. Todos os direitos reservados.
+            © {new Date().getFullYear()} NextiBR — Inovação e Tecnologia. Todos os direitos
+            reservados.
           </p>
         </div>
       </div>
